@@ -1,6 +1,6 @@
 {
   "bundle_format": "1.0.0",
-  "evaluated_at": "2026-10-14T12:00:00Z",
+  "evaluated_at": "2026-12-31T12:00:00Z",
   "engine_version": "0.1.0",
   "engine_sha256": "sha256:136c3fd1c94b22dcf22580e06dc0eaf48be3ca5641df6a2acee662aecb3d8d3e",
   "disclosure": "Synthetic datasets. Every verdict, model, score and metric here was computed by the engine when the site was built; the page only filters those results. The data describes no real people, households, companies or places, and the metrics test software behavior, not real-world performance. Nothing is activated.",
@@ -28,7 +28,7 @@
         "file": "b2b_accounts.universe.json",
         "rows": 8000
       },
-      "bundle_sha256": "sha256:b765ebae132f89088d42579d2f162ca04de7039a8d0d4eba86df2e5d6fd04942"
+      "bundle_sha256": "sha256:e85b8487ff08da86d45abee4aa9b1cc7c40b7bd4a32705e9780499124fc7d963"
     },
     {
       "dataset_id": "geo_areas",
@@ -46,7 +46,7 @@
       },
       "file": "geo_areas.json",
       "universe": null,
-      "bundle_sha256": "sha256:f6e270dcf2027f4b4990e198977f75022dcacfc1624b9d56a10ebcf52070e17b"
+      "bundle_sha256": "sha256:0ba00a42084586e26071165c5db230c282c5ae94fc3920a329afd9a51026c853"
     },
     {
       "dataset_id": "demo_firmo",
@@ -67,7 +67,7 @@
         "file": "demo_firmo.universe.json",
         "rows": 20000
       },
-      "bundle_sha256": "sha256:fd06f7ee2125988dc485a3c07b53c33ba2f03ec931428e871b6e2911521b6e71"
+      "bundle_sha256": "sha256:2ff232286abde04c01c7b331a3ebf4a855df509e1d80250552a2376b1b4203c5"
     },
     {
       "dataset_id": "interest_segments",
@@ -90,7 +90,7 @@
         "file": "interest_segments.universe.json",
         "rows": 20000
       },
-      "bundle_sha256": "sha256:580d5ee8ad1abb24b5aa1fad3765b586cc180b862c7e22c73fb7628836b93a84"
+      "bundle_sha256": "sha256:abc473c8c041df953ad5f14289da4688aac6b6e7a6670a9c9fb939669a499b52"
     },
     {
       "dataset_id": "acr_tv",
@@ -114,7 +114,7 @@
         "file": "acr_tv.universe.json",
         "rows": 15000
       },
-      "bundle_sha256": "sha256:c62868fbd5851ee4ebc4db4afc8dd4e59db6a75d5b31e0bb0ad92793f62cb81d"
+      "bundle_sha256": "sha256:c3d32d00e0135c2b471990c6751ed14293bbf935623435f2a14c06c39799e8df"
     },
     {
       "dataset_id": "web_app",
@@ -139,7 +139,7 @@
         "file": "web_app.universe.json",
         "rows": 20000
       },
-      "bundle_sha256": "sha256:3bc9e7c700b89e64b263ef944449b7b8fd74265d6787a34682945670da467c37"
+      "bundle_sha256": "sha256:273f215cb6aa01fa54d9555b342cb938ce82a5d641846eaaa65af8a574ef9668"
     },
     {
       "dataset_id": "crm",
@@ -164,7 +164,7 @@
         "file": "crm.universe.json",
         "rows": 15000
       },
-      "bundle_sha256": "sha256:632124c89e1e9012d9ebf46ed8f41cc86e3b8d35d1f0144264fd569d529c7dc6"
+      "bundle_sha256": "sha256:c3cbcd4cd9b724f6c15777fa4f3f5f3a65821dab4bc2b83c9f3bdb07bb31c7de"
     },
     {
       "dataset_id": "url_content",
@@ -187,7 +187,7 @@
         "file": "url_content.universe.json",
         "rows": 6000
       },
-      "bundle_sha256": "sha256:b3c4f77787c9548caa3e2471ac40735ccdb308af4ef5bcf80478c8fb3d392481"
+      "bundle_sha256": "sha256:8ffc1a5e5994108cf53e4d3d8379e72f127eed6e4b9e5c9248e89fcb141f83b3"
     }
   ]
 }

@@ -2,7 +2,7 @@
 .SYNOPSIS
 Score the deterministic rules router on a routing suite.
 .NOTES
-Now and TtlHours default to fixture values: the fixture policies are effective 2026-10-01 to 2027-01-01.
+Now and TtlHours default to fixture values: the fixture policies are effective 2026-10-01 to 2027-07-01.
 They are replay settings for the development suite, not platform defaults.
 #>
 param(
