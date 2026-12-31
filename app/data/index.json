@@ -1,6 +1,6 @@
 {
   "bundle_format": "1.0.0",
-  "evaluated_at": "2026-10-14T12:00:00Z",
+  "evaluated_at": "2026-12-31T12:00:00Z",
   "engine_version": "0.1.0",
   "engine_sha256": "sha256:136c3fd1c94b22dcf22580e06dc0eaf48be3ca5641df6a2acee662aecb3d8d3e",
   "disclosure": "Synthetic scenarios. Every decision, ranking and score on this page was computed by the engine when the site was built, at the evaluation time shown; nothing runs while you browse. Synthetic results test software behavior and are not evidence of data quality, model quality or market performance. The release preview is not an approval and nothing is activated.",
@@ -12,7 +12,7 @@
       "summary": "A buyer wants act-alike households exported as a score file. The clean room permits internal scoring and qualifying aggregates, and prohibits row-level export.",
       "requested_task": "task_cr_export_rows",
       "file": "acr_clean_room.json",
-      "bundle_sha256": "sha256:d001db9c37bda6a7c9e1f97f164f118dd6c703299d2735c9ae062c29b1ecc80f"
+      "bundle_sha256": "sha256:b241b283252bdc42a828983d1a8aa23b948d86cc10a73ce2d1e78ec44f08039b"
     },
     {
       "scenario_id": "web_lookalike",
@@ -21,7 +21,7 @@
       "summary": "A buyer wants browsers that resemble a seed list. The same data is also asked for a new propensity model and a bring-your-own remote look-alike model.",
       "requested_task": "task_seed_affinity_score",
       "file": "web_lookalike.json",
-      "bundle_sha256": "sha256:1c97133cec9de2205836783fe6c61ea0e2f7abfc0c1e71cc58b0ca26fdf31483"
+      "bundle_sha256": "sha256:d1dbb587564ed7ed7dfc5dbfcb99a4afcf08a4d51a1fe5c1b9458598c8a7f002"
     },
     {
       "scenario_id": "url_content",
@@ -30,7 +30,7 @@
       "summary": "A buyer wants pages that match a quick-dinner content brief. The available vectors are taxonomy pseudo-vectors without alignment evidence.",
       "requested_task": "task_demo_url_semantic",
       "file": "url_content.json",
-      "bundle_sha256": "sha256:87bf1bd4dc96928c0e7d3f623ddee7d1f59dd25181aad2d90cdbbda66c62a13d"
+      "bundle_sha256": "sha256:0d67905481e23929bb89deae5202caecb200e293610be54820c5141b08ab5ccd"
     },
     {
       "scenario_id": "new_source",
@@ -39,7 +39,7 @@
       "summary": "A new vendor feed arrives before a steward has confirmed what its keys mean. It can be profiled safely; it cannot be scored yet.",
       "requested_task": "task_quarantine_score",
       "file": "new_source.json",
-      "bundle_sha256": "sha256:b4050b88748783cc287ed28c22a505e65beeb1fc30e7e27572050525c2de7a9f"
+      "bundle_sha256": "sha256:f2f2c5bf8ba062a0bc8f72dcbe1f84d0d597ece10f33aa983b07c3cac2b2e459"
     }
   ]
 }

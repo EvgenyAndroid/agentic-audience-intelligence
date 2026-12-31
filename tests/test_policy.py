@@ -36,7 +36,7 @@ def test_silence_is_missing_not_permission():
 
 
 def test_expired_policy_is_not_current():
-    later = datetime(2027, 2, 1, tzinfo=UTC)
+    later = datetime(2027, 8, 1, tzinfo=UTC)
     out = operation_permission({"a": [EXEC_CR]}, "loc_cleanroom_demo", "train", later)
     assert out.outcome == "missing" and out.reason_code == "policy_not_current"
 

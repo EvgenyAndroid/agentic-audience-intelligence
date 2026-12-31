@@ -139,7 +139,7 @@
       "decision": {
         "kind": "task_decision",
         "schema_version": "1.0.0",
-        "decision_id": "dec_task_quarantine_score_1.0.0_20261014T120000Z",
+        "decision_id": "dec_task_quarantine_score_1.0.0_20261231T120000Z",
         "task_ref": {
           "id": "task_quarantine_score",
           "version": "1.0.0"
@@ -285,8 +285,8 @@
         "next_actions": [
           "Complete steward confirmation of the source profile"
         ],
-        "decided_at": "2026-10-14T12:00:00Z",
-        "valid_until": "2027-01-01T00:00:00Z",
+        "decided_at": "2026-12-31T12:00:00Z",
+        "valid_until": "2027-07-01T00:00:00Z",
         "validity_basis": [
           "max_decision_ttl",
           "exec_workspace_demo@1.0.0"
@@ -375,7 +375,7 @@
       "decision": {
         "kind": "task_decision",
         "schema_version": "1.0.0",
-        "decision_id": "dec_task_quarantine_profile_1.0.0_20261014T120000Z",
+        "decision_id": "dec_task_quarantine_profile_1.0.0_20261231T120000Z",
         "task_ref": {
           "id": "task_quarantine_profile",
           "version": "1.0.0"
@@ -445,8 +445,8 @@
         ],
         "reasons": [],
         "next_actions": [],
-        "decided_at": "2026-10-14T12:00:00Z",
-        "valid_until": "2027-01-01T00:00:00Z",
+        "decided_at": "2026-12-31T12:00:00Z",
+        "valid_until": "2027-07-01T00:00:00Z",
         "validity_basis": [
           "max_decision_ttl",
           "exec_workspace_demo@1.0.0"
@@ -487,7 +487,7 @@
         "id": "task_quarantine_score",
         "version": "1.0.0"
       },
-      "decision_ref": "dec_task_quarantine_score_1.0.0_20261014T120000Z",
+      "decision_ref": "dec_task_quarantine_score_1.0.0_20261231T120000Z",
       "task_family": "seed_affinity",
       "verdict": "PROVISIONAL"
     },
@@ -497,7 +497,7 @@
           "id": "task_quarantine_profile",
           "version": "1.0.0"
         },
-        "decision_ref": "dec_task_quarantine_profile_1.0.0_20261014T120000Z",
+        "decision_ref": "dec_task_quarantine_profile_1.0.0_20261231T120000Z",
         "task_family": "intake",
         "position": 1,
         "claim_type": null,
@@ -516,7 +516,7 @@
           "id": "task_quarantine_score",
           "version": "1.0.0"
         },
-        "decision_ref": "dec_task_quarantine_score_1.0.0_20261014T120000Z",
+        "decision_ref": "dec_task_quarantine_score_1.0.0_20261231T120000Z",
         "task_family": "seed_affinity",
         "reason_codes": [
           "unregistered_source_profile"
@@ -530,11 +530,11 @@
     "ranking_status": "ranked",
     "ranking_basis": "The requested task is listed first. Eligible options matching the requested task family follow, then alternatives that answer a different question. Within a group, options are ordered by known cost only; options with unknown cost share a position.",
     "decision_refs": [
-      "dec_task_quarantine_score_1.0.0_20261014T120000Z",
-      "dec_task_quarantine_profile_1.0.0_20261014T120000Z"
+      "dec_task_quarantine_score_1.0.0_20261231T120000Z",
+      "dec_task_quarantine_profile_1.0.0_20261231T120000Z"
     ],
-    "generated_at": "2026-10-14T12:00:00Z",
-    "valid_until": "2027-01-01T00:00:00Z",
+    "generated_at": "2026-12-31T12:00:00Z",
+    "valid_until": "2027-07-01T00:00:00Z",
     "generated_by": {
       "service_id": "aip-recommender",
       "service_version": "0.1.0",
@@ -620,8 +620,8 @@
     }
   ],
   "manifest": {
-    "evaluated_at": "2026-10-14T12:00:00Z",
-    "max_decision_ttl_hours": 1884.0,
+    "evaluated_at": "2026-12-31T12:00:00Z",
+    "max_decision_ttl_hours": 4356.0,
     "engine_version": "0.1.0",
     "engine_sha256": "sha256:136c3fd1c94b22dcf22580e06dc0eaf48be3ca5641df6a2acee662aecb3d8d3e",
     "inputs": [
@@ -655,7 +655,7 @@
       },
       {
         "path": "examples/valid/model_registration/model_byom_lookalike_remote.json",
-        "sha256": "sha256:b671e82dc02781a6ca0ae1114b3f45bc5ea77024e5aa7cc4b334b496ff4d28ad"
+        "sha256": "sha256:dec93c0e81686304f880cdf4e715684991e5fb8fca339d433d744ce1d5faba91"
       },
       {
         "path": "examples/valid/model_registration/model_propensity_logreg_v1.json",
@@ -707,23 +707,23 @@
       },
       {
         "path": "registry/policies/exec_cleanroom_demo.json",
-        "sha256": "sha256:6fc2d7026b2b20538b233e5818d60c14f3a62c45fcbfa4f3593fc01ed73a77e3"
+        "sha256": "sha256:af53c9ac6461edbde50da8bcc93bc72b3a5408d65b10a034d0b432c582109ff7"
       },
       {
         "path": "registry/policies/exec_workspace_demo.json",
-        "sha256": "sha256:28f43182f1bbfed43a23aa96e39ef72ec5cb61fa5f22e2876a20795809747203"
+        "sha256": "sha256:dfcb8b66e9128e691689b9c2099d16085187eef45214f244050ad66ecf8235d6"
       },
       {
         "path": "registry/policies/output_cleanroom_aggregate_only.json",
-        "sha256": "sha256:5af1213a74c0ead763ceb2849427cbbf85e0a1d8b412aec2a18772b50587947a"
+        "sha256": "sha256:b190abd3d7050bf8589f6ec215ea24a17fedc148891e1f77061b568159536467"
       },
       {
         "path": "registry/policies/output_workbench_demo.json",
-        "sha256": "sha256:7df813a98b9b6e947ccd1fc267d260cf232c929018d0b6300f9257da4d215364"
+        "sha256": "sha256:c694baabd27fa4a7af4103366ad0fe8728b503ee727867c77efe06cb47d82f62"
       },
       {
         "path": "registry/policies/output_workspace_demo.json",
-        "sha256": "sha256:b4d36a08a0a503388f49e92d2ad662de70c6171b1b1bc1b1b35df94578952a6c"
+        "sha256": "sha256:a9e685193b91b04a9a5bbf8063bb6dbe91baa93bcd4363fe513e05a72959fe53"
       },
       {
         "path": "registry/profiles/prof_acr_viewing_ref.json",
@@ -781,6 +781,6 @@
     "computed": "build_time",
     "synthetic": true,
     "disclosure": "Synthetic scenarios. Every decision, ranking and score on this page was computed by the engine when the site was built, at the evaluation time shown; nothing runs while you browse. Synthetic results test software behavior and are not evidence of data quality, model quality or market performance. The release preview is not an approval and nothing is activated.",
-    "bundle_sha256": "sha256:b4050b88748783cc287ed28c22a505e65beeb1fc30e7e27572050525c2de7a9f"
+    "bundle_sha256": "sha256:f2f2c5bf8ba062a0bc8f72dcbe1f84d0d597ece10f33aa983b07c3cac2b2e459"
   }
 }

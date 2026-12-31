@@ -48,7 +48,7 @@ aip route --task examples\valid\task\task_cr_export_rows.json `
 aip benchmark --suite fixtures\routing\development --now 2026-10-14T12:00:00Z --ttl-hours 168
 ```
 
-`--now` and `--ttl-hours` are required because the platform supplies no default decision validity. The values above replay the fixtures, whose policies are effective from 2026-10-01 to 2027-01-01.
+`--now` and `--ttl-hours` are required because the platform supplies no default decision validity. The values above replay the fixtures, whose policies are effective from 2026-10-01 to 2027-07-01.
 
 ## Repository layout
 
